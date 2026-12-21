@@ -1,0 +1,12 @@
+site_name: grader-swap-audit
+site_description: "In simulation, auditing a few dozen flipped runs picked clearly better graders"
+site_url: https://the-science-of-insight.github.io/grader-swap-audit/
+repo_url: https://github.com/The-Science-of-Insight/grader-swap-audit
+repo_name: The-Science-of-Insight/grader-swap-audit
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md
