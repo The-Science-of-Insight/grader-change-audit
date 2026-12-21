@@ -44,6 +44,10 @@ grader-swap-audit --help          # or: python -m grader_swap_audit --help
 | `estimate_pass_rate(old, new, idx, human)` |
 | `order_agents(estimates)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
