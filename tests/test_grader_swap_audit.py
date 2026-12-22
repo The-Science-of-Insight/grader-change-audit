@@ -12,7 +12,7 @@ import numpy as np
 import pytest
 
 HERE = Path(__file__).resolve().parent
-import grader_swap_audit as gsa  # noqa: E402
+import grader_change_audit as gsa  # noqa: E402
 
 spec = importlib.util.spec_from_file_location("investigate_cs", HERE / "investigate.py")
 inv = importlib.util.module_from_spec(spec)

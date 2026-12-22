@@ -1,7 +1,7 @@
 """Benchmark case for grader_swap_audit: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import grader_swap_audit as tool
+import grader_change_audit as tool
 
 SIZES = {"small": 200, "large": 5000}
 

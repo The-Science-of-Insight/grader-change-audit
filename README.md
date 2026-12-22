@@ -1,7 +1,7 @@
-# grader-swap-audit
+# grader-change-audit
 
-[![CI](https://github.com/The-Science-of-Insight/grader-swap-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/grader-swap-audit/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-grader-swap-audit.svg)](https://pypi.org/project/soi-grader-swap-audit/)
+[![CI](https://github.com/The-Science-of-Insight/grader-change-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/grader-change-audit/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-grader-change-audit.svg)](https://pypi.org/project/soi-grader-change-audit/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
@@ -9,14 +9,16 @@
 
 grader_swap_audit is a Python tool: given old and new grader verdicts on the same stored runs, it counts flips each way, plans a human audit, estimates which grader is more accurate, estimates the true pass rate with an interval and checks whether agents stay ordered. Use it after changing a grader. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `grader_swap_audit`. Import it as `grader_change_audit`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Agentic evaluation case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-17/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/evals/2026-12-17/software/) · [research log](https://insight.agenticstandardmodel.ai/evals/2026-12-17/log/).
+Agentic evaluation case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-17/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/evals/2026-12-17/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/evals/2026-12-17/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-grader-swap-audit
+pip install soi-grader-change-audit
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import grader_swap_audit
+import grader_change_audit
 ```
 
 ```bash
-grader-swap-audit --help          # or: python -m grader_swap_audit --help
+grader-change-audit --help          # or: python -m grader_change_audit --help
 ```
 
 | Function |
@@ -43,6 +45,10 @@ grader-swap-audit --help          # or: python -m grader_swap_audit --help
 | `stratified_estimate(sizes, n_lab, x_pass)` |
 | `estimate_pass_rate(old, new, idx, human)` |
 | `order_agents(estimates)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -103,7 +109,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/grader-swap-audit/](https://the-science-of-insight.github.io/grader-swap-audit/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/grader-change-audit/](https://the-science-of-insight.github.io/grader-change-audit/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 
